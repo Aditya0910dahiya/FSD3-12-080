@@ -1,4 +1,6 @@
+
 import MyButton from "./MyButton";
+import ProductList from "./components/ProductList";
 
 const User = () => {
   const data = {
@@ -10,7 +12,7 @@ const User = () => {
 
   return (
     <>
-      <h1>Name : {data.name}</h1>
+      <h1>Name: {data.name}</h1>
       <h2>Age: {data.age}</h2>
     </>
   );
@@ -47,7 +49,7 @@ function App() {
 
   return (
     <>
-      <MyButton />
+      <ProductList />
     </>
   );
 }
