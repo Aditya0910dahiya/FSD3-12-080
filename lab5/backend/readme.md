@@ -47,3 +47,10 @@ app.listen(4444, () => {
 1. In express we can add any static html pages with the help of express.static
 2. express support middle where 
 when we have to exixute some function before server execution then we use middle pair app.use always applied to insert any middle pair
+
+
+
+
+
+### React component
+a functtion csn be used ti update the variables value.It is a function that is avilable in  reactand it takes default value of variavle
